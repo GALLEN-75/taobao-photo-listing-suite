@@ -102,8 +102,13 @@ python scripts/comfy_img2img.py --workflow assets/comfyui_workflow_img2img.json 
 - 禁止脚本叠字、程序化绘图、像素合成替代模型生成
 - 绝不自动上传店铺；读取/外传账号凭证一律拒绝
 
+## 许可
+
+个人学习研究与**个人店铺自用免费**；代做套图、代运营等服务性商业用途须取得授权——见 [LICENSE](LICENSE) 与 [COMMERCIAL.md](COMMERCIAL.md)。
+
 ## 版本
 
+- **1.2.0**：新增定制许可 LICENSE（个人/店铺自用免费，商用授权）与 COMMERCIAL.md 商业合作说明
 - **1.1.0**：并入泊松去水印预处理；生图升级为 ComfyUI 优先双引擎；描述与打包同步
 - **1.0.0**：首版——5 图位流程、事实卡门禁、只读验收、上架 CSV 交接
 

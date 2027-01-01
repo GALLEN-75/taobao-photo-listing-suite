@@ -3,7 +3,7 @@ name: taobao-photo-listing-suite
 display_name: 淘宝实拍图到上架套图
 description: 本技能用于把自主拍摄的商品照片按淘宝/天猫规范转化为可上架的整套商品视觉与上架资料——内置实拍图批量去水印（泊松纹理克隆），生成干净主图、纯白底图、场景图、细节图、卖点/尺寸图、详情长图、标题卖点与 CSV 数据包交接，生图优先走本地 ComfyUI（零积分）自动回落内置生图；当用户发来实拍商品照并提到淘宝主图、白底图、场景图、细节图、电商套图、去水印、上架淘宝或商品发布时使用，实际向店铺提交须经用户明确确认。
 agent_created: true
-version: 1.1.0
+version: 1.2.0
 allowed-tools: Read, Write, Edit, Bash, ViewImage, ToolSearch, DeferExecuteTool
 ---
 
