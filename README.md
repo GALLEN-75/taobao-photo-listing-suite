@@ -108,6 +108,8 @@ python scripts/comfy_img2img.py --workflow assets/comfyui_workflow_img2img.json 
 
 ## 版本
 
+- **1.2.2**：修正 `SKILL.md` frontmatter 描述字段的引号与冒号写法，修复开放平台 YAML 解析失败；同步插件清单版本并重新打包
+- **1.2.1**：frontmatter 补齐 `display_name_en` / `description_zh` / `description_en` 开放平台必需字段；移除硬编码本机路径，publish2026 引用改为条件化降级
 - **1.2.0**：新增定制许可 LICENSE（个人/店铺自用免费，商用授权）与 COMMERCIAL.md 商业合作说明
 - **1.1.0**：并入泊松去水印预处理；生图升级为 ComfyUI 优先双引擎；描述与打包同步
 - **1.0.0**：首版——5 图位流程、事实卡门禁、只读验收、上架 CSV 交接

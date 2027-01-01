@@ -6,7 +6,7 @@ description: "把实拍商品照按淘宝/天猫规范转化为整套可上架�
 description_zh: "把自主拍摄的商品照片按淘宝/天猫规范转化为可上架的整套商品视觉与上架资料：批量去水印、生成主图/白底图/场景图/细节图/卖点图、只读验收、上架 CSV 数据包交接；生图优先本地 ComfyUI 零积分，自动回落内置生图。当用户发来实拍商品照并提到淘宝主图、电商套图、去水印或上架淘宝时使用。"
 description_en: "Turn self-shot product photos into a Taobao/Tmall-compliant listing image set and publishing materials - batch watermark removal, hero/white-bg/scene/detail/selling-point images, read-only QA checks, and listing CSV handoff. Prefers local ComfyUI (zero credits) with automatic fallback to built-in image generation. Use when the user sends product photos and mentions Taobao hero images, e-commerce image sets, watermark removal, or listing on Taobao."
 agent_created: true
-version: 1.2.1
+version: 1.2.2
 allowed-tools: Read, Write, Edit, Bash, ViewImage, ToolSearch, DeferExecuteTool
 ---
 
