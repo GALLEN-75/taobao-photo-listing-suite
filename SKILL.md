@@ -2,9 +2,9 @@
 name: taobao-photo-listing-suite
 display_name: 淘宝实拍图到上架套图
 display_name_en: Taobao Photo Listing Suite
-description: 本技能用于把自主拍摄的商品照片按淘宝/天猫规范转化为可上架的整套商品视觉与上架资料——内置实拍图批量去水印（泊松纹理克隆），生成干净主图、纯白底图、场景图、细节图、卖点/尺寸图、详情长图、标题卖点与 CSV 数据包交接，生图优先走本地 ComfyUI（零积分）自动回落内置生图；当用户发来实拍商品照并提到淘宝主图、白底图、场景图、细节图、电商套图、去水印、上架淘宝或商品发布时使用，实际向店铺提交须经用户明确确认。
-description_zh: 把自主拍摄的商品照片按淘宝/天猫规范转化为可上架的整套商品视觉与上架资料：批量去水印、生成主图/白底图/场景图/细节图/卖点图、只读验收、上架 CSV 数据包交接；生图优先本地 ComfyUI 零积分，自动回落内置生图。当用户发来实拍商品照并提到淘宝主图、电商套图、去水印或上架淘宝时使用。
-description_en: Turn self-shot product photos into a Taobao/Tmall-compliant listing image set and publishing materials: batch watermark removal, hero/white-bg/scene/detail/selling-point images, read-only QA checks, and listing CSV handoff. Prefers local ComfyUI (zero credits) with automatic fallback to built-in image generation. Triggers when the user sends product photos and mentions Taobao hero images, e-commerce image sets, watermark removal, or listing on Taobao.
+description: "把实拍商品照按淘宝/天猫规范转化为整套可上架视觉与上架资料：批量去水印、主图/白底图/场景图/细节图/卖点图、只读验收、CSV 数据包；生图优先本地 ComfyUI（零积分），自动回落内置生图。"
+description_zh: "把自主拍摄的商品照片按淘宝/天猫规范转化为可上架的整套商品视觉与上架资料：批量去水印、生成主图/白底图/场景图/细节图/卖点图、只读验收、上架 CSV 数据包交接；生图优先本地 ComfyUI 零积分，自动回落内置生图。当用户发来实拍商品照并提到淘宝主图、电商套图、去水印或上架淘宝时使用。"
+description_en: "Turn self-shot product photos into a Taobao/Tmall-compliant listing image set and publishing materials - batch watermark removal, hero/white-bg/scene/detail/selling-point images, read-only QA checks, and listing CSV handoff. Prefers local ComfyUI (zero credits) with automatic fallback to built-in image generation. Use when the user sends product photos and mentions Taobao hero images, e-commerce image sets, watermark removal, or listing on Taobao."
 agent_created: true
 version: 1.2.1
 allowed-tools: Read, Write, Edit, Bash, ViewImage, ToolSearch, DeferExecuteTool
